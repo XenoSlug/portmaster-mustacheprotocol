@@ -27,9 +27,7 @@
     },
     "rtr": true,
     "runtime": null,
-    "reqs": [
-      "opengl"
-    ],
+    "reqs": [],
     "arch": [
       "aarch64"
     ]

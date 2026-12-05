@@ -1,0 +1,26 @@
+# Disable retsurf's built-in Z/X/Enter keyboard bindings so PortMaster gptokeyb
+# and native Gamepad API events do not conflict with Mustache Protocol controls.
+name = "Mustache Protocol (Passthrough)"
+
+[pad]
+up = "passthrough"
+down = "passthrough"
+left = "passthrough"
+right = "passthrough"
+a = "passthrough"
+b = "passthrough"
+x = "passthrough"
+y = "passthrough"
+l1 = "passthrough"
+r1 = "passthrough"
+l2 = "passthrough"
+r2 = "passthrough"
+l3 = "passthrough"
+r3 = "passthrough"
+start = "passthrough"
+
+[stick.left]
+analog = "passthrough"
+
+[stick.right]
+analog = "passthrough"
